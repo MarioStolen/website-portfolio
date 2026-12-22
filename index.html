@@ -10,6 +10,18 @@
   <link rel="stylesheet"
     href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
   <link rel="stylesheet" href="style.css">
+  <style>
+    /* Photography gallery */
+    .photo-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+    .photo { margin: 0; padding: 10px; border-radius: 22px; }
+    .photo .frame { position: relative; aspect-ratio: 4 / 5; border-radius: 14px; overflow: hidden;
+      display: grid; place-items: center; background: rgba(127, 127, 127, .16); }
+    .photo .frame span { padding: 12px; text-align: center; font: 400 12px 'JetBrains Mono', monospace; opacity: .7; }
+    .photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .photo figcaption { padding: 12px 6px 4px; font-weight: 600; }
+    @media (max-width: 820px) { .photo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } }
+    @media (max-width: 460px) { .photo-grid { grid-template-columns: 1fr; } }
+  </style>
 </head>
 
 <body>
@@ -26,6 +38,7 @@
         <a class="logo" href="#top">Muhammad Zackrees<i>.</i></a>
         <ul>
           <li><a class="link" href="#work">Work</a></li>
+          <li><a class="link" href="#photos">Photos</a></li>
           <li><a class="link" href="#about">About</a></li>
           <li><a class="link" href="#path">Path</a></li>
         </ul>
@@ -35,12 +48,13 @@
 
     <header class="hero" id="top">
       <div>
-        <span class="eyebrow">Designer &amp; Content Creator</span>
+        <span class="eyebrow">Designer, Content Creator &amp; Photographer</span>
         <h1>I build calm, minimalist interfaces that feel <em>effortless</em> to use.</h1>
         <p class="lede">I design and code websites and apps for small teams and student startups, from the first sketch
-          to the shipped page. </p>
+          to the shipped page. I also photograph weddings and convocations.</p>
         <div class="cta">
           <a class="btn btn-solid" href="#work">See my work</a>
+          <a class="btn btn-ghost" href="#photos">View my photos</a>
           <a class="btn btn-ghost" href="#contact">Say hello</a>
         </div>
       </div>
@@ -112,6 +126,40 @@
       </div>
     </section>
 
+    <section id="photos">
+      <div class="sec-head">
+        <h2 class="title">Photography</h2>
+        <p>Weddings and convocations, captured and edited for clients.</p>
+      </div>
+      <div class="photo-grid">
+        <!-- Put your pictures in a "photos" folder. To add more, copy a whole <figure> block. -->
+        <figure class="photo glass">
+          <div class="frame"><span>photos/wedding-1.jpg</span><img src="photos/wedding-1.jpg" alt="Wedding photograph 1" loading="lazy" onerror="this.remove()"></div>
+          <figcaption>Wedding</figcaption>
+        </figure>
+        <figure class="photo glass">
+          <div class="frame"><span>photos/wedding-2.jpg</span><img src="photos/wedding-2.jpg" alt="Wedding photograph 2" loading="lazy" onerror="this.remove()"></div>
+          <figcaption>Wedding</figcaption>
+        </figure>
+        <figure class="photo glass">
+          <div class="frame"><span>photos/wedding-3.jpg</span><img src="photos/wedding-3.jpg" alt="Wedding photograph 3" loading="lazy" onerror="this.remove()"></div>
+          <figcaption>Wedding</figcaption>
+        </figure>
+        <figure class="photo glass">
+          <div class="frame"><span>photos/convo-1.jpg</span><img src="photos/convo-1.jpg" alt="Convocation photograph 1" loading="lazy" onerror="this.remove()"></div>
+          <figcaption>Convocation</figcaption>
+        </figure>
+        <figure class="photo glass">
+          <div class="frame"><span>photos/convo-2.jpg</span><img src="photos/convo-2.jpg" alt="Convocation photograph 2" loading="lazy" onerror="this.remove()"></div>
+          <figcaption>Convocation</figcaption>
+        </figure>
+        <figure class="photo glass">
+          <div class="frame"><span>photos/convo-3.jpg</span><img src="photos/convo-3.jpg" alt="Convocation photograph 3" loading="lazy" onerror="this.remove()"></div>
+          <figcaption>Convocation</figcaption>
+        </figure>
+      </div>
+    </section>
+
     <section id="about">
       <div class="sec-head">
         <h2 class="title">About me</h2>
@@ -136,6 +184,10 @@
                 <span class="tag">PHP</span><span class="tag">MySQL</span></div>
           </div>
           <div class="skill-group">
+            <h4>Photography</h4>
+            <div class="tags"><span class="tag">Weddings</span><span class="tag">Convocations</span><span class="tag">Photo editing</span></div>
+          </div>
+          <div class="skill-group">
             <h4>Working style</h4>
             <div class="tags"><span class="tag">Git</span><span class="tag">Team Collaboration</span><span class="tag">Client
                 communication</span></div>
@@ -158,11 +210,11 @@
           </div>
         </li>
         <li class="row glass">
-          <div class="when"> 2024 - Present</div>
+          <div class="when">2024 – Present</div>
           <div>
-          <h3>Freelance Photographer</h3>
-          <div class="org">Wedding and convocations</div>
-          <p>Capture and edit pictures for clients.</p>
+            <h3>Freelance Photographer</h3>
+            <div class="org">Weddings and convocations</div>
+            <p>Capture and edit pictures for clients.</p>
           </div>
         </li>
         <li class="row glass">
